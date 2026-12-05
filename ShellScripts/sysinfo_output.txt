@@ -1,0 +1,12 @@
+Ravi Dabas | YOUR_ROLL_NUMBER | Sat Dec  5 19:16:13 UTC 2026
+CPU Information:
+CPU(s):                                  2
+Model name:                              AMD EPYC 7763 64-Core Processor
+Core(s) per socket:                      1
+Memory Information:
+Total: 7.8Gi Used: 1.9Gi
+Top 3 CPU Processes:
+   1911 MainThread       3.4
+   1887 MainThread       1.3
+   1932 MainThread       0.7
+Report generated successfully.
