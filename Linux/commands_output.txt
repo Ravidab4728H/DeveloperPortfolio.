@@ -1,0 +1,49 @@
+total 112
+drwxr-x--- 1 codespace codespace 4096 Dec  5 19:09 .
+drwxr-xr-x 1 root      root      4096 Dec  5 19:05 ..
+drwxrwxr-x 2 codespace codespace 4096 Oct 28 18:51 .anaconda
+-rw-r--r-- 1 codespace codespace  220 Mar 31  2024 .bash_logout
+-rw-r--r-- 1 codespace codespace 5885 Oct 28 18:48 .bashrc
+drwxrwxr-x 1 codespace codespace 4096 Dec  5 19:09 .cache
+drwxrwxr-x 3 codespace codespace 4096 Oct 28 18:51 .conda
+drwxr-xr-x 1 codespace codespace 4096 Dec  5 19:09 .config
+drwx------ 5 codespace codespace 4096 Dec  5 19:09 .copilot
+lrwxrwxrwx 1 root      root        47 Dec  5 19:08 .docker -> /workspaces/.codespaces/.persistedshare/.docker
+lrwxrwxrwx 1 root      root        17 Oct 28 19:05 .dotnet -> /usr/share/dotnet
+-rw-r--r-- 1 codespace codespace  126 Dec  5 19:08 .gitconfig
+drwxr-xr-x 2 root      root      4096 Oct 28 19:05 .hugo
+drwxrwxr-x 2 codespace codespace 4096 Oct 28 19:05 .jupyter
+drwxrwxr-x 6 codespace codespace 4096 Oct 28 19:05 .local
+drwxr-xr-x 2 root      root      4096 Oct 28 19:05 .maven
+drwxr-xr-x 2 codespace root      4096 Oct 28 19:01 .minikube
+drwxrwxr-x 4 codespace codespace 4096 Oct 28 18:50 .npm
+drwxr-xr-x 1 codespace codespace 4096 Oct 28 19:00 .oh-my-zsh
+drwxrwxr-x 2 codespace codespace 4096 Oct 28 19:05 .php
+-rw-r--r-- 1 codespace codespace  807 Mar 31  2024 .profile
+drwxr-xr-x 2 root      root      4096 Oct 28 19:05 .python
+drwxr-xr-x 2 root      root      4096 Oct 28 19:05 .ruby
+drwxr-xr-x 5 codespace codespace 4096 Dec  5 19:09 .vscode-remote
+-rw-r--r-- 1 codespace codespace   22 Oct 28 18:48 .zprofile
+-rw-r--r-- 1 codespace codespace 4196 Oct 28 18:48 .zshrc
+lrwxrwxrwx 1 root      root        33 Oct 28 19:05 java -> /usr/local/sdkman/candidates/java
+lrwxrwxrwx 1 root      root        20 Oct 28 19:05 nvm -> /usr/local/share/nvm
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+codespa+       1  0.0  0.0   1136   808 ?        Ss   19:05   0:00 /sbin/docker-init -- /bin/sh -c echo Container started trap "exit 0" 15 /usr/local/share/ssh-init.sh /usr/local/share/docker-init.sh exec "$@" while sleep 1 & wait $!; do :; done -
+codespa+       7  0.0  0.0   2804  1760 ?        S    19:05   0:00 /bin/sh -c echo Container started trap "exit 0" 15 /usr/local/share/ssh-init.sh /usr/local/share/docker-init.sh exec "$@" while sleep 1 & wait $!; do :; done -
+root         186  0.0  0.0  12024  3080 ?        Ss   19:05   0:00 sshd: /usr/sbin/sshd [listener] 0 of 10-100 startups
+root         350  0.0  0.6 1894212 50376 ?       Sl   19:05   0:00 /usr/bin/containerd --config /etc/containerd/config.toml
+root         418  0.1  1.1 1885824 95792 ?       Sl   19:05   0:00 dockerd --containerd /run/containerd/containerd.sock --dns 168.63.129.16
+codespa+    1607  0.0  0.0   2804  1768 ?        Ss   19:08   0:00 /bin/sh
+root        1631  0.0  0.0   2804  1856 ?        Ss   19:08   0:00 /bin/sh
+codespa+    1878  0.0  0.0   2808  1820 ?        Ss   19:09   0:00 sh /home/codespace/.vscode-remote/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/bin/code-server --log trace --force-disable-user-env --server-data-dir /home/codespace/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/codespace/.vscode-remote/data/Machine/.connection-token-fd90a6deb021003d28f232fd2199a70348aa3d28 --extensions-download-dir /home/codespace/.vscode-remote/extensionsCache --install-builtin-extension GitHub.vscode-pull-request-github --install-builtin-extension github.github-vscode-theme --install-builtin-extension github.codespaces --do-not-sync --start-server  --enable-remote-auto-shutdown --skip-requirements-check
+codespa+    1887  1.7  2.2 1819060 179200 ?      Sl   19:09   0:05 /vscode/bin/linux-x64/fd90a6deb021003d28f232fd2199a70348aa3d28/node /vscode/bin/linux-x64/fd90a6deb021003d28f232fd2199a70348aa3d28/out/server-main.js --log trace --force-disable-user-env --server-data-dir /home/codespace/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/codespace/.vscode-remote/data/Machine/.connection-token-fd90a6deb021003d28f232fd2199a70348aa3d28 --extensions-download-dir /home/codespace/.vscode-remote/extensionsCache --install-builtin-extension GitHub.vscode-pull-request-github --install-builtin-extension github.github-vscode-theme --install-builtin-extension github.codespaces --do-not-sync --start-server  --enable-remote-auto-shutdown --skip-requirements-check
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          32G   12G   19G  38% /
+tmpfs            64M     0   64M   0% /dev
+shm              64M     0   64M   0% /dev/shm
+/dev/root        29G   16G   13G  56% /vscode
+/dev/sda1        44G  4.0G   38G  10% /tmp
+/dev/loop4       32G   12G   19G  38% /workspaces
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       1.9Gi       436Mi        64Mi       5.8Gi       5.8Gi
+Swap:             0B          0B          0B
